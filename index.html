@@ -1,0 +1,122 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Escolhe Aí!</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <main class="container">
+
+        <header>
+            <h1>ESCOLHE <span>AÍ!</span></h1>
+            <p>Escolha o desafio e descubra quem vai cumprir!</p>
+        </header>
+
+        <!-- TELA DE CADASTRO -->
+        <section id="telaCadastro" class="painel">
+            <h2>Vamos começar!</h2>
+            <p class="subtitulo">Primeiro, informe os participantes e os desafios.</p>
+
+            <label for="nome1">Primeiro participante</label>
+            <input type="text" id="nome1" placeholder="Digite o primeiro nome">
+
+            <label for="nome2">Segundo participante</label>
+            <input type="text" id="nome2" placeholder="Digite o segundo nome">
+
+            <label for="desafio1">Desafio 1</label>
+            <textarea id="desafio1" placeholder="Digite o primeiro desafio"></textarea>
+
+            <label for="desafio2">Desafio 2</label>
+            <textarea id="desafio2" placeholder="Digite o segundo desafio"></textarea>
+
+            <label for="penalidade">Penalidade por recusar</label>
+            <input
+                type="text"
+                id="penalidade"
+                value=""
+            >
+
+            <button id="iniciar">COMEÇAR JOGO</button>
+        </section>
+
+        <!-- TELA DE ESCOLHA -->
+        <section id="telaEscolha" class="painel escondido">
+            <h2>Escolha seu desafio!</h2>
+            <p class="subtitulo">
+                Clique em um dos desafios para descobrir quem vai cumprir.
+            </p>
+
+            <div class="participantes">
+                <span id="participante1"></span>
+                <span class="versus">VS</span>
+                <span id="participante2"></span>
+            </div>
+
+            <div class="desafios">
+                <button class="cartao" id="escolher1">
+                    <span class="numero">DESAFIO 01</span>
+                    <strong id="textoDesafio1"></strong>
+                    <span class="clique">CLIQUE PARA ESCOLHER</span>
+                </button>
+
+                <button class="cartao" id="escolher2">
+                    <span class="numero">DESAFIO 02</span>
+                    <strong id="textoDesafio2"></strong>
+                    <span class="clique">CLIQUE PARA ESCOLHER</span>
+                </button>
+            </div>
+
+            <p id="avisoEscolha" class="aviso"></p>
+        </section>
+
+        <!-- TELA DE RESULTADO -->
+        <section id="telaResultado" class="painel escondido">
+            <p class="subtitulo">O sorteio foi realizado!</p>
+
+            <div class="resultado">
+                <span class="emoji">🎲</span>
+                <h2>QUEM VAI CUMPRIR?</h2>
+                <h1 id="nomeSorteado"></h1>
+
+                <div class="desafioResultado">
+                    <span>DESAFIO ESCOLHIDO</span>
+                    <p id="desafioSorteado"></p>
+                </div>
+            </div>
+
+            <h3 id="perguntaAceitar">Vai cumprir o desafio?</h3>
+
+            <div class="botoesResposta" id="botoesResposta">
+                <button id="aceitar" class="botaoAceitar">
+                    VOU CUMPRIR!
+                </button>
+
+                <button id="recusar" class="botaoRecusar">
+                    RECUSAR
+                </button>
+            </div>
+
+            <div id="mensagemFinal" class="mensagem escondido"></div>
+
+            <button id="voltar" class="botaoSecundario escondido">
+                ESCOLHER OUTRO DESAFIO
+            </button>
+
+            <button id="novoJogo" class="botaoSecundario">
+                NOVO JOGO
+            </button>
+        </section>
+
+        <footer>
+            <p>Escolhe Aí! — A sorte está lançada. 🍀</p>
+        </footer>
+
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
